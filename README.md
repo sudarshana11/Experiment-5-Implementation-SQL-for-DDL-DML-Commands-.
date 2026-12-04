@@ -156,16 +156,24 @@ FROM PATIENT;
 # Output : 
  
 Database : COLLEGE 
+
  <img width="422" height="150" alt="image" src="https://github.com/user-attachments/assets/a6febaec-01d6-435a-8ea5-b7459104c759" />
+ 
  <img width="466" height="200" alt="image" src="https://github.com/user-attachments/assets/32e22494-3aec-4a97-826d-fbb34cee0f6d" />
 
  
 Database : HOSPITAL 
- <img width="503" height="165" alt="image" src="https://github.com/user-attachments/assets/632bb173-d54c-4d67-9c99-19f43e49c4b8" />
+
+<img width="503" height="165" alt="image" src="https://github.com/user-attachments/assets/632bb173-d54c-4d67-9c99-19f43e49c4b8" />
+ 
 <img width="512" height="113" alt="image" src="https://github.com/user-attachments/assets/603b31d7-fdbe-4337-b0a5-3fc901d0a672" />
+
 <img width="477" height="93" alt="image" src="https://github.com/user-attachments/assets/bebeb9c0-a49f-4503-b6f4-751ef6db9af3" />
+
 <img width="491" height="117" alt="image" src="https://github.com/user-attachments/assets/b5344c4f-fe7e-4494-bdcd-7db5a3fc593c" />
+
 <img width="303" height="90" alt="image" src="https://github.com/user-attachments/assets/9d950355-5f44-4138-8c90-b2d61208cdac" />
+
 <img width="202" height="93" alt="image" src="https://github.com/user-attachments/assets/b6393ed7-bbb5-44d7-ab28-d1f47dc7824d" />
 
 
